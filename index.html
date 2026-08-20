@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ff5f9e">
+  <title>Momo Website 🥟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="floating-layer" aria-hidden="true"></div>
+
+  <main class="app">
+    <div class="progress" id="progress">
+      <span class="dot active"></span><span class="dot"></span>
+      <span class="dot"></span><span class="dot"></span>
+    </div>
+
+    <section class="screen active" id="screen1">
+      <div class="momo big">🥟</div>
+      <p class="mini">A tiny plan for a great day ✨</p>
+      <h1>Hey Friend! 💗</h1>
+      <p class="subtitle">I have one very important question for you...</p>
+      <button class="primary" onclick="goTo(2)">Let's Go ✨</button>
+    </section>
+
+    <section class="screen" id="screen2">
+      <div class="momo">🥟</div>
+      <p class="mini">Question 1 💕</p>
+      <h1>Momo khana janey? 😋</h1>
+      <p class="subtitle">Be honest... this is a very serious question.</p>
+      <div class="buttons">
+        <button class="primary" onclick="yesClicked()">YES 😋</button>
+        <button class="secondary" id="noBtn" onclick="noClicked()">NO 😭</button>
+      </div>
+      <p class="hint" id="hint"></p>
+    </section>
+
+    <section class="screen" id="screen3">
+      <div class="momo">🥟💗</div>
+      <p class="mini">Yay! 🎉</p>
+      <h1>Kaile jane?</h1>
+      <p class="subtitle">Pick a date for our momo mission 🥟</p>
+      <input class="date" type="date" id="datePicker">
+      <button class="primary" onclick="confirmDate()">Next ✨</button>
+    </section>
+
+    <section class="screen" id="screen4">
+      <div class="momo sad">🥟</div>
+      <p class="mini">Almost there...</p>
+      <h1>Sure? Pakka? 🥺</h1>
+      <p class="subtitle">No changing your mind after this! 😭</p>
+      <button class="primary" onclick="finish()">Pakka! 💗</button>
+      <button class="secondary" onclick="finish()">Actually, yes 😋</button>
+    </section>
+
+    <section class="screen final" id="screen5">
+      <div class="confetti">🎉 ✨ 💕 🎊 ✨ 💗 🎉</div>
+      <div class="momo couple">🥟 🥟</div>
+      <p class="mini">Momo mission confirmed! 🥟</p>
+      <h1>Okay xa ta! 💖</h1>
+      <p class="subtitle">See you for yummy momos! 😋</p>
+      <div class="chosen-date" id="chosenDate">Date selected 💕</div>
+      <button class="primary" onclick="restart()">Again? 🔄</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
